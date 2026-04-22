@@ -1,0 +1,12 @@
+venv/
+chroma_db/
+uploads/
+.env
+__pycache__/
+*.pyc
+*.pdb
+test.pdf
+test2.pdf
+test_loader.py
+test_embedder.py
+test_generator.py
